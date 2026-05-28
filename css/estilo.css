@@ -1,0 +1,227 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Lobster&display=swap');
+@import url();
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: "Dancing Script", cursive;
+    /*font-family: "Lobster", sans-serif;*/
+
+}
+
+/*acima e padrao para todo (novo site) estilo.css*/
+
+.navbar{
+    display: flex;
+    flex-flow:row wrap ;
+    height: 100px;
+   /* background: aqua;*/
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    background-image:linear-gradient(180deg,#ff2978,white);
+}
+
+.logo{
+    flex: 20%;
+  margin-left:10% ;
+   
+    text-align: left;
+}
+.logo h1{
+    text-align: center;
+    color: white;
+    font-size: 40px;
+  
+}
+.menu{
+    flex:70%;
+   
+    text-align: right;
+    text-decoration: none;
+    padding: 20px; 
+    color:  rgba(189, 7, 7, 0.616);  
+}
+
+.menu a{
+    color:white;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 20px 16px;
+
+}
+.menu a:hover{
+    color:rgba(189, 7, 7, 0.616);
+    border-top: 4px solid white;
+}
+#botao{
+    background:rgba(189, 7, 7, 0.616) ;
+    padding: 10px 25px;
+    color: white;
+    border-radius: 5px;
+    margin-right: 20%;
+    margin-left: 5%;
+    
+}
+
+#botao:hover{
+    border: none;
+    background: #261181;
+}
+.header{
+    display: flex;
+  flex-flow: row wrap;
+   /* height: 600px   tirando tamanho adapta tela ;*/
+    background: white;
+    justify-content: center;
+    align-items: center;
+    /* aline itens cenralizo- resto texto vai adaptar */
+   padding-top: 150px;
+
+}
+.headline{
+    margin-left: 10%;
+    flex: 40%;
+    /* border: 1px solid black; */
+}
+.headline h2{
+    font-weight: 900;
+    /* font-weigt   deixa negrito*/
+    font-size:size20px;
+    color: #180f41;
+    padding: 0;
+    margin: 0; 
+    /* estava separado testo cima e texto baaixo tirando margin paading ficarao juntos cima*/
+      
+}
+.headline p{
+    color: gray;
+   text-align: center;
+   
+}
+.contact-btn{
+    display: inline-block;
+     /*inlain block adapat texto botao estava cima texto */
+    background: #ff2978;
+    padding: 20px;
+    color: white;
+    text-transform: uppercase;
+     /*text uppercase tudo MAIUSCOLO */
+     border-radius: 5px;
+     text-decoration: none;
+}
+.contact-btn:hover{
+    background: #261181;
+
+}
+
+.img-headline{
+    margin-right: 10%;
+    flex: 40%;
+    /* border: 1px solid deeppink; */
+    text-align: center;
+  
+}
+section{
+    display: inline-block;
+    margin-top: 80px;  
+    /* border: 1px solid black; */
+    margin-left: 5%;
+    margin-right: 5%; 
+    text-align: center;
+    padding: 5%;
+    /* width: 90%; */
+
+   
+     
+}
+section h2{
+margin-top: 0;
+  font-size: 50px;
+  margin: 0;
+  font-weight: bold;
+  color: #261181;
+
+}
+.servicos{
+  display: inline-block;
+  margin-top: 5%;
+  
+}
+.card{
+    display: inline-block;
+   text-align: center;
+    height: 300px;
+    width: 300px; 
+    /*width ainhp as coluna = nao estavo comseguino= coluna estava tudo baixo */
+
+    border:1px solid red;
+    border-radius: 10px;
+    cursor: pointer;
+    /* cursor pointer maozinha - ntem varios*/
+}
+.card:hover{
+    background: #ff2978;
+    color: white;
+    padding: 40px;    
+}
+.card:hover img{
+    display: none;
+}
+.card:hover .card-text{
+    display: none;
+}
+.card:hover .texto-oculto{
+    display: block;
+}
+
+.texto-oculto{
+    display: none;
+
+}
+footer{
+    margin-top: 100px;
+    height: 400px;
+    background-image:linear-gradient(180deg,white,#ff2978);
+    text-align: center;
+    border-top: 5px solid white;
+          
+}
+
+.logo-rodape{
+    padding: 100px;
+}
+.agencia{
+     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: white;
+    font-size: 34px;
+}
+.watts{
+    position: fixed;
+    bottom: 5px;
+    right: 5px;
+    width:100px ;  
+
+}
+
+.fale-conosco{
+    position: fixed;
+    bottom:50px;
+    right: 18px;
+    color: #ff2978;
+    font-size: 30px;
+   
+
+}
+
+  
+
+
+h1{
+    text-shadow: 5px 2px #ff2978  ;
+}
